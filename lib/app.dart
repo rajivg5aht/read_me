@@ -1,0 +1,18 @@
+import 'package:flutter/material.dart';
+import 'views/dashboard_view.dart';
+
+class App extends StatelessWidget {
+  const App({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      title: 'Classwork 2',
+      theme: ThemeData(
+        primarySwatch: Colors.blue,
+      ),
+      home: const DashboardViewNew(),
+    );
+  }
+}
